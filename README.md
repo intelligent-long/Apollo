@@ -4,6 +4,8 @@
 
 被精神分裂症（树苗嫁接）开发的 通讯软件，界面美观，功能完善，提供中央服务器，提供私有化服务器部署文件和 Android 客户端安装文件。
 
+<h3>   <a href="https://apollo-server.龍.icu/web/broadcast/channel/LONG">主页</a> </h3>
+
 <h3>   <a href="https://github.com/intelligent-long/Apollo/releases">下载</a> </h3>
 
 ---
@@ -63,7 +65,8 @@
 5. **服务启动**：
    * **图形化方式**：将 apollo-server-properties.json 文件复制到与 jar 文件同级目录，双击 jar 文件运行，填写内容，运行服务端。
    * **命令行方式 (CLI)**：填写 apollo-server-properties.json 内容，执行 `java -jar 程序文件.jar -cli apollo-server-properties.json` ，运行服务端。
-6. **客户端**：安装客户端，连接服务端。
+6. **网络配置（可选）**：配置域名，配置反向代理，配置 HTTPS...
+7. **客户端**：安装客户端，连接服务端。
 
 ---
 
